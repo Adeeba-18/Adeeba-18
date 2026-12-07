@@ -7,6 +7,7 @@
 Data Engineer and AI Evaluation Fellow focused on reliable data pipelines and trustworthy AI outputs. I support Python and SQL ETL workflows, build Power BI dashboards from business requirements, and evaluate AI-generated text and visual content using rubric-based scoring for accuracy, relevance, clarity, and instruction following.
 
 ![Skills](https://skillicons.dev/icons?i=python,azure,aws,terraform,git,github&perline=6)
+
 Azure Data Factory • Databricks • Apache Spark • Delta Lake • Power BI • SQL
 
 ## Featured projects
