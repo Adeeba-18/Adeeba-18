@@ -1,17 +1,13 @@
 ![Adeeba Begum - Data Engineer | AI Evaluation Fellow](banner.png)
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=800&lines=Data+Engineer;AI+Evaluation+Fellow;Building+reliable+data+pipelines;Scoring+LLM+outputs+with+rubrics)
+
 # Hi, I'm Adeeba Begum
 
 Data Engineer and AI Evaluation Fellow focused on reliable data pipelines and trustworthy AI outputs. I support Python and SQL ETL workflows, build Power BI dashboards from business requirements, and evaluate AI-generated text and visual content using rubric-based scoring for accuracy, relevance, clarity, and instruction following.
 
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Skills](https://skillicons.dev/icons?i=python,azure,aws,terraform,git,github&perline=6)
+Azure Data Factory • Databricks • Apache Spark • Delta Lake • Power BI • SQL
 
 ## Featured projects
 
@@ -33,6 +29,9 @@ Data Engineer and AI Evaluation Fellow focused on reliable data pipelines and tr
 ## Currently
 - Building the AI Response Evaluation Dashboard in Power BI
 - Open to Data Engineer, Business/Data Analyst, and AI evaluation roles (remote or relocation)
+
+## My GitHub in 3D
+![3D contribution graph](profile-3d-contrib/profile-night-rainbow.svg)
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/adeeba-begum
