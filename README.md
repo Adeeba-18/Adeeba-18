@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Adeeba-18/dataform-retail-analytics">
+    <img src="banner.svg" alt="Animated data pipeline: orders and order_items flow through staging into daily_sales, with all 5 data quality checks passed" width="100%">
+  </a>
+</p>
+
 ![Adeeba Begum - Data Engineer | AI Evaluation Fellow](banner.png)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=800&lines=Data+Engineer;AI+Evaluation+Fellow;Building+reliable+data+pipelines;Scoring+LLM+outputs+with+rubrics)
@@ -9,14 +15,6 @@ Data Engineer and AI Evaluation Fellow focused on reliable data pipelines and tr
 ![Skills](https://skillicons.dev/icons?i=python,azure,aws,terraform,git,github&perline=6)
 
 Azure Data Factory • Databricks • Apache Spark • Delta Lake • Power BI • SQL • BigQuery • Dataform
-
-## Latest build
-
-<p align="center">
-  <a href="https://github.com/Adeeba-18/dataform-retail-analytics">
-    <img src="banner.svg" alt="Animated data pipeline: orders and order_items flow through staging into daily_sales, with all 5 data quality checks passed" width="100%">
-  </a>
-</p>
 
 ## Featured projects
 
