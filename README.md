@@ -13,7 +13,7 @@ Azure Data Factory • Databricks • Apache Spark • Delta Lake • Power BI �
 | Project | What it shows |
 |---|---|
 | **[Dataform Retail Analytics Pipeline](https://github.com/Adeeba-18/dataform-retail-analytics)** | Dataform pipeline on BigQuery: staging tables, a daily sales table, and 5 data quality checks (duplicates and nulls), all passing. |
-| **[HIREEDGE - Employability Analytics Dashboard](https://github.com/Adeeba-18/hireedge-employability-dashboard)** | Interactive Power BI dashboard over 5,000 job postings: hiring demand by state, salary insights, employment types, and a dedicated Missouri view. |
+| **[HIREEDGE - Employability Analytics Dashboard](https://github.com/Adeeba-18/hireedge-employability-dashboard)** | Interactive Power BI dashboard over 5,000 job postings: hiring demand by state, salary insights, employment types, and a dedicated Missouri view. **[Open the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiYWU1ZGMxYjAtOGU1OS00ZTUzLWE2ZmItNDg3ZjRjYjI5ZjJjIiwidCI6IjcwYzYwNjA4LTYxN2QtNDFhYS05NjkyLTM4NTI3MzA2NTExMyIsImMiOjZ9)** |
 | **[AI Response Evaluation Dashboard](https://github.com/Adeeba-18/ai-response-evaluation-dashboard)** | Rubric-based LLM evaluation (accuracy, relevance, clarity, instruction following) visualized in Power BI, built on a self-created practice dataset. |
 | **[Enterprise Architecture on AWS](https://github.com/Adeeba-18/aws-three-tier-architecture)** | Three-tier AWS architecture with Terraform: VPC public/private subnets, security groups, and IAM least-privilege permissions. |
 
