@@ -1,14 +1,6 @@
 <p align="center">
-  <a href="https://github.com/Adeeba-18/dataform-retail-analytics">
-    <img src="banner.svg" alt="Animated data pipeline: orders and order_items flow through staging into daily_sales, with all 5 data quality checks passed" width="100%">
-  </a>
+  <img src="banner.svg" alt="Adeeba Begum, Data Engineer and AI Evaluation Fellow. Animated banner." width="100%">
 </p>
-
-![Adeeba Begum - Data Engineer | AI Evaluation Fellow](banner.png)
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=800&lines=Data+Engineer;AI+Evaluation+Fellow;Building+reliable+data+pipelines;Scoring+LLM+outputs+with+rubrics)
-
-# Hi, I'm Adeeba Begum
 
 Data Engineer and AI Evaluation Fellow focused on reliable data pipelines and trustworthy AI outputs. I support Python and SQL ETL workflows, build Power BI dashboards from business requirements, and evaluate AI-generated text and visual content using rubric-based scoring for accuracy, relevance, clarity, and instruction following.
 
